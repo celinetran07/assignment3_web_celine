@@ -1,0 +1,36 @@
+body {
+    background-image: url('../img/frowning.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+footer {
+    display: flex;
+    align-items: flex-end;
+    margin-top: auto;
+}
+
+#quote_container {
+    display: flex;
+    align-content: center;
+    background-color: rgba(122, 119, 119, 0.329);
+    width: min-content;
+    padding: 10px;
+    margin: auto;
+}
+
+h1 {
+    display: flex;
+    font-size: 35px;
+    font-family: 'Architects Daughter', cursive;
+    color: white;
+    justify-content: center;
+    text-align: center;
+}
+
+html {
+    /* To make use of full height of page*/
+    min-height: 100%;
+    margin: 0;
+}
