@@ -4,12 +4,12 @@
 "use strict";
 document.addEventListener("DOMContentLoaded", setup);
 //placed these as global variables to prevent declaration repetitions inside of displayquote and dealwithneterror
-let text = document.querySelector('#quote');
-let textError = document.querySelector('#errorOccur');
+const text = document.querySelector('#quote');
+const textError = document.querySelector('#errorOccur');
 //global variable for index that will be used inside of changeimg function
 let index = 0;
 //This will create an array filled with pictures.
-let imgArr = new Array();
+const imgArr = new Array();
 imgArr[0] = "img/angry.jpg"
 imgArr[1] = "img/disgusted.jpg"
 imgArr[2] = "img/sad.jpg"
