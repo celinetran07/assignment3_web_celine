@@ -77,7 +77,7 @@ function displayQuote(quote) {
 }
 /**
  * This function will empty the quote inside of the quote box and use the passed in error to display the problem and ask user to try again.
- * @param {Error} error 
+ * @param {Error} error The error passed in from getQuote when there is a problem.
  */
 function dealWithNetError(error) {
     text.textContent = '';
