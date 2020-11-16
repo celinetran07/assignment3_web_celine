@@ -1,3 +1,6 @@
+/**
+ * @author Celine Tran 
+ */
 "use strict";
 document.addEventListener("DOMContentLoaded", setup);
 //placed these as global variables to prevent declaration repetitions inside of displayquote and dealwithneterror
